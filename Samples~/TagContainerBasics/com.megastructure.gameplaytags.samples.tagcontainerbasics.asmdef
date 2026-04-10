@@ -1,0 +1,16 @@
+﻿{
+  "name": "com.megastructure.gameplaytags.samples.tagcontainerbasics",
+  "rootNamespace": "Megastructure.GameplayTags.Samples.TagContainerBasics",
+  "references": [
+    "GUID:6d946e60ac6c4357a7b4310a8c515555"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

@@ -1,0 +1,18 @@
+﻿{
+  "name": "com.megastructure.gameplaytags",
+  "displayName": "Gameplay Tags",
+  "version": "0.1.0",
+  "unity": "2022.3",
+  "description": "A general GameObject tagging system for Unity. Includes tag instance stacking and GameObject extension methods for easy access to tags anywhere.",
+  "author": {
+    "name": "megastructure"
+  },
+  "dependencies": { },
+  "samples": [
+    {
+      "displayName": "Tag Container Basics",
+      "description": "Minimal scene showing the basics of working with GameplayTags and GameplayTagContainers",
+      "path": "Samples~/TagContainerBasics"
+    }
+  ]
+}
